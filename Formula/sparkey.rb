@@ -1,26 +1,26 @@
 class Sparkey < Formula
   desc "Capture coding-agent sessions from Claude Code, Cursor, Codex, and more"
   homepage "https://sparkey.ai"
-  version "0.6.6"
+  version "0.6.7"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://install.sparkey.ai/v0.6.6/sparkey-darwin-arm64"
-      sha256 "52269bb1ab8301f1baabca4bb1b544ec7e633cd4b2b7a06b7ffc1215b9b5e7b7"
+      url "https://install.sparkey.ai/v0.6.7/sparkey-darwin-arm64"
+      sha256 "29bd79391e0b79e602ce496e6cccfd01a03c7f0485d7313ed5399ede1bbd59e2"
     else
-      url "https://install.sparkey.ai/v0.6.6/sparkey-darwin-x64"
-      sha256 "6ee5ded08028f385b4ba98757a23bbeef068ecdab2236a929453ffccfadc230f"
+      url "https://install.sparkey.ai/v0.6.7/sparkey-darwin-x64"
+      sha256 "9910a7867490593359a98ab1959737d07bc0a80c37a84c68e921497fb6604317"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://install.sparkey.ai/v0.6.6/sparkey-linux-arm64"
-      sha256 "b8625e0c75687c74e33d2fc181e8422732286a01c8d75d4849e00ddf65aaa1b8"
+      url "https://install.sparkey.ai/v0.6.7/sparkey-linux-arm64"
+      sha256 "f4b8ddc69b741f48388f0bc1f0cd70d5725ff6033a4b68ff56d29eddf44271bb"
     else
-      url "https://install.sparkey.ai/v0.6.6/sparkey-linux-x64"
-      sha256 "e8696dbead3274e937435ee3fbb3ec72d588b3209840c5a13ac8cb8e019ae0a8"
+      url "https://install.sparkey.ai/v0.6.7/sparkey-linux-x64"
+      sha256 "fcfaaff2af8250368c294f6a40adda12a1cb87f40bf01011d2b4d517e87c3939"
     end
   end
 
